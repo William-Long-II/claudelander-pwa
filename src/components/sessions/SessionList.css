@@ -1,0 +1,28 @@
+.session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  overflow-y: auto;
+}
+
+.session-list-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: #808080;
+}
+
+.session-list-empty p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.session-list-empty-hint {
+  margin-top: 8px !important;
+  font-size: 13px !important;
+  color: #666;
+}

@@ -1,0 +1,26 @@
+.connection-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #2d2d2d;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.connection-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.connection-status-text {
+  color: #d4d4d4;
+}
+
+.connection-status-desktop {
+  color: #808080;
+  padding-left: 8px;
+  border-left: 1px solid #424242;
+}
